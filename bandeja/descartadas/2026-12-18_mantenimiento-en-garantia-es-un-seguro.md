@@ -1,12 +1,14 @@
 ---
 tipo: propuesta
+estado: descartada
+descartada: 2026-12-20
+motivo: "Viene de una Entrega Boost; Oscar definió que las entregas son informativas, no de conocimiento."
 fecha: 2026-12-18
 caduca: 2027-01-17
 familia_sugerida: "[[familia-E]]"
 extiende: ""
 empresa: "[[Hybrytec]]"
 evidencia: "https://app.fireflies.ai/view/01MA4TTH3F106XB0PGGQ98P8W9?t=2599"
-estado: pendiente
 formulado_por: Oscar
 ---
 

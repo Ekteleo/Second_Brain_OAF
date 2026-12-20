@@ -4,6 +4,11 @@
 # cuando una grabación sin asistentes no coincide con ninguna.
 
 reglas:
+  - patron: "Entrega Boost"
+    cliente: Hybrytec
+    tipo: informativa
+    nota: "Decisión de Oscar 2026-12-20: las entregas de Boost a Gabriel son informativas, no de conocimiento. No se sugiere decodificar ni alimentan conceptos. Las procesa la tarea 'Decodificación de entregas BOOST'."
+
   - patron: "Daily _ BOOST"
     cliente: Hybrytec
     tipo: cliente-operativa

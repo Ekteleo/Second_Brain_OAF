@@ -65,6 +65,10 @@ tipos:
   entrevista:
     alimenta_conocimiento: false
     carpeta_destino: Sin-clasificar
+  informativa:
+    sugerir_decodificacion: false
+    alimenta_conocimiento: false
+    # Se guarda el crudo y nada más. Oscar, 2026-12-20.
   interna-ftdots:
     alimenta_conocimiento: true
   personal:
