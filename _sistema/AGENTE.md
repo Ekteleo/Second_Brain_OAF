@@ -44,6 +44,9 @@ Máximo 3 entre (b) y (c) por grabación; (a) no tiene tope. Cero es válido. Un
 
 **d) Modelo de la empresa.** Si la reunión afirma o refuta una hipótesis, una creencia o una decisión de la empresa, crea o actualiza la nota correspondiente en `empresas/<Empresa>/` (hipotesis, creencias, decisiones, capacidades) con su evidencia. No inventes: si no quedó afirmado, va como propuesta en el reporte.
 
+## Paso 4e — Caducidad
+Al inicio de cada corrida, toda nota de `bandeja/propuestas/` con `caduca` anterior a hoy y sin ninguna situación de uso que la enlace se mueve a `bandeja/caducadas/` con `estado: caducada`. No se borra. Lístalas en el reporte.
+
 ## Paso 5 — Reporte
 Escribe `bandeja/reportes/AAAA-MM-DD.md` y entrega el mismo contenido como mensaje final, con seis secciones: procesadas (tabla con "¿decodificar?" donde aplique), clasificaciones por confirmar, decodificaciones generadas, conocimiento (situaciones nuevas, evidencias agregadas, propuestas nuevas, con enlaces a sus archivos), listas para borrar de Fireflies, errores.
 
