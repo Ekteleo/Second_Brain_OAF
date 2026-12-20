@@ -12,7 +12,7 @@ Cada nota declara su `tipo` en el frontmatter. Los enlaces `[[...]]` en el front
 
 | Tipo | Carpeta | Campos clave | Relaciones |
 | --- | --- | --- | --- |
-| concepto | `conocimiento/conceptos/` | codigo, familia, titulo, estado (consolidado, retirado), consolidado | se_encadena_con → concepto |
+| concepto | `conocimiento/conceptos/` | codigo, familia, titulo, estado (consolidado, retirado), consolidado; en el cuerpo: en sus palabras, gatillo, cómo lo aplica, **preguntas que lo activan** | se_encadena_con → concepto |
 | tension | `conocimiento/tensiones/` | codigo (T#), estado (abierta, resuelta), resolucion | conceptos → concepto |
 
 ## Puente
@@ -20,7 +20,7 @@ Cada nota declara su `tipo` en el frontmatter. Los enlaces `[[...]]` en el front
 | Tipo | Carpeta | Campos clave | Relaciones |
 | --- | --- | --- | --- |
 | situacion | `empresas/<E>/situaciones/` | fecha, resultado (pendiente, funcionó, no funcionó, mixto), evidencia (URL con ?t=) | concepto → concepto · empresa → empresa · hipotesis/decision opcionales |
-| propuesta | `bandeja/propuestas/` | fecha, caduca (fecha + 30 días), evidencia | concepto (si extiende uno) · empresa |
+| propuesta | `bandeja/propuestas/` | fecha, caduca (fecha + 30 días), evidencia, codigo_propuesto (solo las heredadas de Drive), preguntas que lo activan | concepto (si extiende uno) · empresa |
 
 ## Lado de la empresa
 

@@ -1,0 +1,80 @@
+# Mapa de clientes del agente de reuniones FtDots
+# Regla de resolución: primero dominio de participantes externos, luego patrón de título,
+# luego inferencia por contenido (marcada como cliente_inferido=true).
+# Oscar edita este archivo; el agente propone cambios en el reporte diario, nunca los aplica solo.
+
+propios:
+  - ftdots.com
+
+clientes:
+  Hybrytec:
+    nombre_completo: Hybrytec S.A.S.
+    carpeta: Hybrytec
+    dominios:
+      - hybrytec.com
+    palabras_clave:
+      - BOOST
+      - Boost
+      - Colgas
+      - salud de activos
+      - fotovoltaico
+      - Arenales
+    destinatarios: []
+
+  LMS:
+    nombre_completo: Laboratorio María Salomé
+    carpeta: LMS
+    dominios: []
+    palabras_clave:
+      - LMS
+      - María Salomé
+      - Maria Salome
+      - anticaída
+      - lifting
+    destinatarios: []
+
+  Rancherito:
+    nombre_completo: El Rancherito
+    carpeta: Rancherito
+    dominios:
+      - elrancherito.com.co
+    palabras_clave:
+      - Rancherito
+      - B2chat
+      - BCHAT
+      - domicilios
+    destinatarios: []
+
+  Comfama:
+    nombre_completo: Comfama
+    carpeta: Comfama
+    dominios: []
+    palabras_clave:
+      - Comfama
+    destinatarios: []
+
+# Tipos de reunión. Ningún tipo genera informe solo: la decodificación es siempre a pedido de Oscar.
+# `sugerir_decodificacion: true` hace que el reporte diario la marque con "¿decodificar?".
+tipos:
+  cliente-estrategica:
+    sugerir_decodificacion: true
+    alimenta_conocimiento: true
+  cliente-operativa:
+    sugerir_decodificacion: false   # solo si el contenido lo amerita (ver AGENTE.md, Paso 5)
+    alimenta_conocimiento: true
+  entrevista:
+    alimenta_conocimiento: false
+    carpeta_destino: Sin-clasificar
+  interna-ftdots:
+    alimenta_conocimiento: true
+  personal:
+    alimenta_conocimiento: false
+    carpeta_destino: Sin-clasificar
+  otro:
+    alimenta_conocimiento: false
+    carpeta_destino: Sin-clasificar
+
+# Clasificación de tipo cuando no hay regla de título: >= 90 min se etiqueta cliente-estrategica
+# (solo afecta la sugerencia en el reporte; nunca genera informe por sí sola).
+heuristica_tipo:
+  minutos_para_presumir_estrategica: 90

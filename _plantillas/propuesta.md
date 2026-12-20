@@ -12,4 +12,8 @@ evidencia: ""
 
 - **En sus palabras:** 
 - **Gatillo:** 
-- **Cómo lo aplica:** 
+- **Cómo lo aplica:**
+
+## Preguntas que lo activan
+
+- 

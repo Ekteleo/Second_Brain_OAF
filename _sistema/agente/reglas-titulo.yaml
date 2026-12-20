@@ -1,0 +1,51 @@
+# Reglas de título → cliente / tipo
+# Se aplican sobre el título de la grabación en Fireflies, sin distinguir mayúsculas.
+# Orden: la primera regla que coincide gana. Oscar edita; el agente propone nuevas reglas
+# cuando una grabación sin asistentes no coincide con ninguna.
+
+reglas:
+  - patron: "Daily _ BOOST"
+    cliente: Hybrytec
+    tipo: cliente-operativa
+
+  - patron: "Alineación BOOST"
+    cliente: Hybrytec
+    tipo: cliente-operativa
+
+  - patron: "Liquidación de Proyectos Boost"
+    cliente: Hybrytec
+    tipo: cliente-operativa
+
+  - patron: "BOOST Capacidad Negocio"
+    cliente: Hybrytec
+    tipo: cliente-estrategica
+
+  - patron: "Conversemos |"
+    cliente: Hybrytec
+    tipo: entrevista
+    nota: "Entrevistas a candidatos; nunca se resumen para terceros ni alimentan conocimiento."
+
+  - patron: "LMS"
+    cliente: LMS
+    tipo: cliente-estrategica
+
+  - patron: "B2chat"
+    cliente: Rancherito
+    tipo: cliente-operativa
+
+  - patron: "Comfama"
+    cliente: Comfama
+    tipo: cliente-estrategica
+
+  # Título automático de Fireflies ("Oct 06, 12:16 PM") sin asistentes: inferir por contenido.
+  # Si es Oscar reflexionando solo sobre su trabajo o decisiones, tipo=personal.
+  - patron: "^[A-Z][a-z]{2} \\d{2}, \\d{1,2}:\\d{2} (AM|PM)$"
+    es_regex: true
+    cliente: null
+    tipo: inferir
+
+prefijos_ignorados:
+  - "RV:"
+  - "RE:"
+  - "FW:"
+  - "Fwd:"

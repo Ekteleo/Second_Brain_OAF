@@ -16,4 +16,8 @@ se_encadena_con: []
 - **En sus palabras:** 
 - **Gatillo:** 
 - **Cómo lo aplica:** 
-- **Se encadena con:** 
+- **Se encadena con:**
+
+## Preguntas que lo activan
+
+- 

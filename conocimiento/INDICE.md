@@ -40,4 +40,4 @@ Migrado desde Drive (`Conocimiento/base/INDICE.md`) el 2026-12-20. Los 25 concep
 
 ## Pendiente
 
-- Triage de las ~97 propuestas de `Conocimiento/propuestas/` en Drive (2026-10-16 a 2026-12-18). Ver `_sistema/reglas.md`, regla de caducidad.
+- 119 propuestas heredadas en `bandeja/propuestas/` (A8–A17, B8–B21, C5–C26, D6–D15, E3–E45 y P1–P20), migradas del documento "Conceptos y preguntas - segundo cerebro FtDots" (Drive, 2026-12-19) con sus preguntas. Falta traer la evidencia de cada una desde `Conocimiento/propuestas/` en Drive y hacer el triage.
