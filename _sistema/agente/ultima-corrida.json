@@ -1,21 +1,30 @@
 {
-  "ultima_fecha": "2026-12-21T14:00:00Z",
+  "ultima_fecha": "2026-12-22T18:36:24Z",
   "corrida_anterior": {
-    "fecha_ejecucion": "2026-12-22T10:55:00Z",
-    "grabaciones_procesadas": 1,
-    "nota": "Una grabacion nueva: Daily _ BOOST 12-21 14:00Z (37,16 min), Hybrytec por dominio y regla de titulo. Ninguna propuesta caducada. Se retiraron las sugerencias de decodificar y los pendientes de tipo de las Entregas Boost, resueltos por Oscar el 12-20 (informativa).",
+    "fecha_ejecucion": "2026-12-23T11:00:00Z",
+    "grabaciones_procesadas": 2,
+    "nota": "Dos grabaciones nuevas del 12-22: Daily _ BOOST 14:00Z (35,80 min, sin Oscar) y LMS - Diseno comercial 18:36Z (154,37 min). Ninguna propuesta caducada.",
     "crudos": {
-      "01M9TWRWF1H819FPYXXCJTXHDK": "Reuniones/Hybrytec/crudo/2026-12-21_01M9TWRWF1H819FPYXXCJTXHDK.md (1D_3YNFk6o0n9L8Yvv-05Na8uHLTSbk-P), 305 frases 00:00-36:55, 46.245 bytes, fileSize identico. confidencial: false; nota de sensibilidad por estrategia de licitacion."
+      "01MA2KXH1AVZ1PG3AT366K7G4Q": "Reuniones/Hybrytec/crudo/2026-12-22_01MA2KXH1AVZ1PG3AT366K7G4Q.md (1azH2-mUNxBu5h_TtSKIQY-vxrgwpiDc9), 261 frases 01:26-35:36, 41.455 bytes, fileSize identico. confidencial: false.",
+      "01MAFGMNQ0V953157PM3TW05JE": "Reuniones/LMS/crudo/2026-12-22_01MAFGMNQ0V953157PM3TW05JE.md (1BRVkvJ_WgW_GOW07G8VVo0SWK9alfAMn), 1.296 frases 00:00-2:34:22, 164.144 bytes, fileSize identico. confidencial: true (salud personal)."
     },
-    "conocimiento": "1 situacion (A4): empresas/Hybrytec/situaciones/2026-12-21_A4_licitacion-promisol-atlantico.md. Evidencias: P2, C26. Propuesta nueva: bandeja/propuestas/2026-12-21_se-enuncia-la-capacidad-no-se-entrega-el-diagnostico.md. Modelo de empresa: empresas/Hybrytec/capacidades/curvas-iv-con-personal-propio.md. Fuera del tope: C9 (?t=855).",
+    "conocimiento": "4 situaciones LMS (B2, C1, C2, A6). Evidencias: C16, E27 y la propuesta del 12-21. Propuesta nueva: 2026-12-22_en-pricing-la-pregunta-es-como-cobro-no-cuanto. Modelo LMS: 3 decisiones, LMS-H1, 1 creencia. Hybrytec: actualizadas la situacion A4 y la capacidad de curvas I-V. Fuera del tope: D15, C23, E25, velocidad del dinero.",
     "decodificar_sugeridas": [
+      "01MAFGMNQ0V953157PM3TW05JE LMS - Diseno comercial 12-22: ALTA. Cierra las sesiones de diseno comercial: tipificacion y clasificacion de canales, Copidrogas, Novaventa/Linea Directa, squad de Farmatodo y pricing. Decodificar junto con 01M8W2HESVWF4R5SZ50Y8D39JK (12-02) y 01M9TWRWG84B3801GMYA31V1PX (12-14).",
       "01M9ZJETVWD9B4K5GES760G15V RV: Liquidacion de Proyectos Boost 12-16: MEDIA. Ultima preliquidacion de Oscar; Camilo fija el criterio con el que evaluara a Gabriel ('no solo respondas por las ventas... tambien por el orden', ?t=3112; 'el dueno del negocio sos vos', ?t=3133) y el antecedente Power (?t=2983). Cifras textuales: Colgas pagado completo, pendiente 2 millones (?t=193), adicional DPS Hacienda Cadiz 2 millones 977 (?t=344), retegarantias SEO 7 millones y 24 millones 900 ya pagados (?t=465), Villa Campestre 5 millones (?t=532), Limpieza de Paneles margen 27 -> 22 (?t=794), Popular Power 8 millones 200 (?t=823), traslado inventarios 4 millones 200 (?t=855), holgura 10 millones para cepillo ~8 millones, margen 24,17 (?t=906), cepillo 3 a 3,5 millones (?t=962), dano ARA 2 millones 640 (?t=1188), Recertificacion OC 105 millones, ejecutado 45 millones 400, costos 47 millones, -2 millones, 14 millones 400 de dic-2025, 178 sedes (?t=1237-1435), Interactuar 18 millones (?t=1642), Desaliadas margen proyectado 32 (?t=1777), piloto 300 mil pesos/mes (?t=2231), Colgas Salud de Activos 34 millones a facturar, OC 47 millones hasta diciembre, piloto 8,8 megas -> 18,8 megas (?t=2277-2314), Arfinca 10 millones (?t=2427), Invesa correctivo nuevo 36 millones (?t=2566), margen Invesa cerca de 40 no 57 (?t=2591), Invesa 28 Fronius -> 22 (?t=2722), sobreejecucion de gastos ~40 millones (?t=3202). Operativa pero con redefinicion del problema (orden como condicion de escala) y cambio de responsable. Si se decodifica, junto con la Entrega.",
       "Siguen vigentes sin respuesta registrada: 01M9RJDTVDXFPWDBAQ8GZFJ6DB (Junta asesora LMS 12-15, ALTA; decodificar junto con 01M9TWRWG84B3801GMYA31V1PX y 01M8W2HESVWF4R5SZ50Y8D39JK), 01M9T8CSSA1DCNHK91JSS5W45B (Licitacion Colgas - Revision 12-14, ALTA; presentada, respuesta en enero), 01M9TWRWG84B3801GMYA31V1PX (LMS Seguimiento Comercial 12-14, ALTA), 01M991JXAXCQP090ER7Y1T6TKC (Cierre de contrato y transicion de Boost 12-07, ALTA; ahora junto con la Entrega 12-16), 01M98Y7QV7Z86DH3F6TBJEQJ0Y (Ajuste de propuesta integral Nutresa 12-07, MEDIA), 01M8W2HESVWF4R5SZ50Y8D39JK (LMS Diseno Comercial 12-02, ALTA), 01M8C5Z6D6Y60FD69RWP5HEJZG (Licitacion - Colgas revision, ALTA), 01M87JRM7C1J2PQM6ZXF32M06Y (Revision Colgas 11-25, MEDIA), 01M8Q0W1FJ53GY2GTZPNZQKYTK (OET Optimizacion 11-30, BAJA), 01M8ZG3VHZZZNHZPWRGTGNYG1Y (Daily 12-11, opcional), 01M98N759T4N3DYS92WJJ83JPH (Daily 12-14, no), 01M9QXTQ4MKMXR20W092PMEG9G (Daily 12-15, no), 01M9TG7Y6ZKP23VW7RYA2HYBDH (Daily 12-16, no)"
     ],
     "pendientes_confirmacion": [
-      "NUEVA (12-22): ASR del 12-21: 'Fayen' = Fabian (mismos pendientes de Doria y Villa Campestre); 'Flyno' (termografia de los sistemas de 600 y 800, por contexto dron), 'BLO', 'BEC' y 'GAR' sin resolver. Confirmar.",
-      "NUEVA (12-22): la licitacion Promisol Atlantico podria aplicar tambien D2 (el valor se define desde el problema del cliente, ?t=1261/1292). Solo se creo la situacion de A4; confirmar si Oscar quiere las dos.",
-      "NUEVA (12-22): hipotesis de empresa sin crear: ganar Atlantico (9 megas) reabre el contrato marco con Promisol (?t=837; Gabriel situa la apertura hacia marzo, ?t=662). Capacidad sin crear: operar fuera de la Costa Norte con aliados, posiblemente perdida (?t=1671). Confirmar si entran.",
+      "NUEVA (12-23): LMS 12-22: hablantes inferidos por contenido: Speaker 1 Oscar, 2 Andres, 3 gerencia general (probablemente Sandra), 4 Juan, 5 Daniela, 6 Jorge, 7 Catalina. Confirmar o corregir (la creencia 'la gente recuerda la marca' y la duda de LMS-H1 dependen de esto).",
+      "NUEVA (12-23): LMS 12-22: son dos tipologias de canal (vende en su punto / traslada descuento) o tres (operador logistico, mayorista, cliente final)? Oscar trabaja con dos (52:44, 1:12:13); en 1:11:40 se leen tres nombres provisionales y el resumen de Fireflies fija tres.",
+      "NUEVA (12-23): LMS 12-22, cifras por conciliar: Novaventa '170 mil millones' (57:09) y '170 millones' (1:09:30); perdida '560 millones, 2.560 millones' (2:26:07) y '1.300 millones... 70% de la perdida' (1:29:56); los 307 puntos hacen 'el 80' (47:00) o 'casi el 90%' (1:55:17).",
+      "NUEVA (12-23): LMS-H1 (Copidrogas con venta y contribucion altas): el criterio de refutacion lo redacto el agente. Confirmar o ajustar.",
+      "NUEVA (12-23): confirmar confidencial: true en el crudo de LMS 12-22 (salud personal 00:00-02:41 y 1:27:11-1:27:23).",
+      "NUEVA (12-23): segundo Daily sin Oscar (12-22; el primero fue 12-15). Se guardo el crudo y solo se agrego una evidencia en voz de Gabriel a la propuesta del 12-21. Sigue abierta la regla propuesta el 12-16.",
+      "NUEVA (12-23): Hybrytec 12-22, sin resolver en ASR: 'PBhigh' (34:32, sede con unos tres dias de margen), 'INDI' (21:14), 'Solaire' (18:51), 'CPS' (03:48), 'AU/audio' (02:58, 03:17).",
+      "Arrastrado 12-22: ASR del 12-21: 'Fayen' = Fabian (mismos pendientes de Doria y Villa Campestre); 'Flyno' (termografia de los sistemas de 600 y 800, por contexto dron), 'BLO', 'BEC' y 'GAR' sin resolver. Confirmar.",
+      "Arrastrado 12-22: la licitacion Promisol Atlantico podria aplicar tambien D2 (el valor se define desde el problema del cliente, ?t=1261/1292). Solo se creo la situacion de A4; confirmar si Oscar quiere las dos.",
+      "Arrastrado 12-22: hipotesis de empresa sin crear: ganar Atlantico (9 megas) reabre el contrato marco con Promisol (?t=837; Gabriel situa la apertura hacia marzo, ?t=662). Capacidad sin crear: operar fuera de la Costa Norte con aliados, posiblemente perdida (?t=1671). Confirmar si entran.",
       "Arrastrado 12-20: confirmar confidencial: true en los crudos del 12-18 (Daily: salud personal 00:05-01:43; Entrega: valoraciones de personas y salario 1:03:53-1:04:48).",
       "Arrastrado 12-20: C7 recibio evidencia en voz de Gabriel, no de Oscar. Confirmar si cuenta como evidencia del concepto o solo como contexto.",
       "Arrastrado 12-20: ASR del 12-18: 'A Hover'/'Ajover'/'a Joer'/'a Joe' = Ajover (cliente de Promisol); 'leemos sistemas' = recibimos; 'Pigma'/'Pigman'/'Pitman' = mismo aliado; 'Semu Chica'/'Guagua Chica' = Aguachica; 'Gnostic'/'CNO' sin resolver; 'Trina' = proveedor de trackers (probablemente Trina Tracker, no verificado). Confirmar.",
@@ -46,7 +55,8 @@
       "opcional (11-26): fragmentos LMS < 5 min -> tipo 'otro' / marcar fragmento"
     ],
     "errores": [
-      "Ninguna falla de API. El transcript llego en linea y se transcribio al crudo desde esa respuesta (305 frases); no hay cotejo automatico contra Fireflies."
+      "El crudo de LMS supera 100 KB (164.144 bytes); subio completo.",
+      "El transcript del Daily llego en linea y se transcribio al crudo desde esa respuesta (261 frases); no hay cotejo automatico contra Fireflies."
     ]
   },
   "ids_procesados": [
@@ -132,6 +142,8 @@
     "01M9TWRWF9RQTXYJQX667PYTDQ",
     "01M9TWRWF6GN4JGRJC1TQ0RJ13",
     "01MA4TTH3F106XB0PGGQ98P8W9",
-    "01M9TWRWF1H819FPYXXCJTXHDK"
+    "01M9TWRWF1H819FPYXXCJTXHDK",
+    "01MA2KXH1AVZ1PG3AT366K7G4Q",
+    "01MAFGMNQ0V953157PM3TW05JE"
   ]
 }
