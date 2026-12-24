@@ -27,3 +27,4 @@ formulado_por: Oscar
 
 - 2026-12-21 · [[Hybrytec]] · Daily BOOST, citas arriba.
 - 2026-12-22 · [[Hybrytec]] · Daily BOOST, sin Oscar. En voz de Gabriel, que ya aplica la regla al preparar la oferta de Promisol: "la idea es mostrarles capacidad, nosotros no vamos a llegar a ellos y decirle mira vimos que que tienen tantos inversores fuera" ([07:17](https://app.fireflies.ai/view/01MA2KXH1AVZ1PG3AT366K7G4Q?t=437)).
+- 2026-12-23 · [[Hybrytec]] · Daily BOOST, sin Oscar. En voz de Gabriel: "le estamos dando toda la información sin que ellos nos hayan dado nada... aquí nos vamos a parar con capacidades y no con la realidad" ([23:20](https://app.fireflies.ai/view/01MA2KXH1CD6VCTH0N7G4FNG0F?t=1400)).

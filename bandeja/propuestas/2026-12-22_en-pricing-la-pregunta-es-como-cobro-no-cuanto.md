@@ -26,3 +26,5 @@ formulado_por: Oscar
 ## Evidencia
 
 - 2026-12-22 · [[LMS]] · Diseño comercial, citas arriba.
+- 2026-12-23 · [[Hybrytec]] · Entrega del backlog a Gabriel. Para Colgas cambia la estructura de cobro por tramos de megas, con un precio menor por encima de 30 ([28:34](https://app.fireflies.ai/view/01MAJ4K5D1HBK02KH6RVV0HVNR?t=1714)).
+- 2026-12-23 · INFD (empresa sin registrar) · Entrevistas. Oscar, hablante inferido, sobre iluminación: "Entonces pasa la métrica no a vender bombillos, sino a vender metros cuadrados iluminados" ([07:58](https://app.fireflies.ai/view/01MAHQQM8RVN46PZWQZVHTKT34?t=478)).
