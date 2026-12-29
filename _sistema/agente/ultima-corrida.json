@@ -1,14 +1,16 @@
 {
-  "ultima_fecha": "2026-12-24T14:00:00Z",
+  "ultima_fecha": "2026-12-28T19:00:00Z",
   "corrida_anterior": {
-    "fecha_ejecucion": "2026-12-25T10:51:00Z",
-    "grabaciones_procesadas": 1,
-    "nota": "Una grabacion nueva: Daily _ BOOST del 12-24 (con Oscar). Ninguna propuesta caducada.",
+    "fecha_ejecucion": "2026-12-29T10:51:00Z",
+    "grabaciones_procesadas": 2,
+    "nota": "Dos grabaciones nuevas del 12-28: Daily _ BOOST y Revision - Licitacion Promisol. Ninguna propuesta caducada.",
     "crudos": {
-      "01MA2KXH1KK2Y7ETE3PWVB0W8T": "Reuniones/Hybrytec/crudo/2026-12-24_01MA2KXH1KK2Y7ETE3PWVB0W8T.md (10oL4uQ57pYtDwXhASKFNumk2z_H2JTsu), 268 frases 00:27-34:25, 40.908 bytes, fileSize identico. confidencial: true (salud personal)."
+      "01MAF079YEPDKDMRMYND3Z4ARF": "Reuniones/Hybrytec/crudo/2026-12-28_01MAF079YEPDKDMRMYND3Z4ARF.md (1TROH9NmTItArfZBJ_PFWv08fGc-1uUFN), 399 frases 00:07-56:40, 63.380 bytes, fileSize identico. confidencial: true (conversacion sobre personas del equipo).",
+      "01MAZ0EV07GFA4HHTTB12243EN": "Reuniones/Hybrytec/crudo/2026-12-28_01MAZ0EV07GFA4HHTTB12243EN.md (1IejyRhFLHptZC3mOBRy9vObctdW9GTyY), 302 frases 00:00-35:25, 43.475 bytes, fileSize identico."
     },
-    "conocimiento": "0 situaciones. Evidencias (3): P13, E22, E45. Propuestas nuevas: 0. Actualizadas la situacion A4 (Promisol) y la capacidad de curvas I-V.",
+    "conocimiento": "1 situacion (B7). Evidencias (5): B21, C21, E10, E23, E37. Propuestas nuevas: 1 (horas efectivas). Modelo Hybrytec: 1 creencia, 1 decision; actualizadas la situacion A4 (Promisol) y la capacidad de curvas I-V.",
     "decodificar_sugeridas": [
+      "01MAF079YEPDKDMRMYND3Z4ARF Daily 12-28: no. 01MAZ0EV07GFA4HHTTB12243EN Revision Promisol 12-28: no.",
       "01MA2KXH1KK2Y7ETE3PWVB0W8T Daily 12-24: no.",
       "01MAD34DPB15VZ7NPJ119286N3 1-1 con Camilo 12-23: ALTA. Alcance de la siguiente intervencion.",
       "01MAHQQM8RVN46PZWQZVHTKT34 y 01MAHQSR850XG6VQ1Q6ERWMHQX INFD 12-23: ALTA, juntas.",
@@ -18,9 +20,14 @@
       "Siguen vigentes sin respuesta registrada: 01M9RJDTVDXFPWDBAQ8GZFJ6DB (Junta asesora LMS 12-15, ALTA; decodificar junto con 01M9TWRWG84B3801GMYA31V1PX y 01M8W2HESVWF4R5SZ50Y8D39JK), 01M9T8CSSA1DCNHK91JSS5W45B (Licitacion Colgas - Revision 12-14, ALTA; presentada, respuesta en enero), 01M9TWRWG84B3801GMYA31V1PX (LMS Seguimiento Comercial 12-14, ALTA), 01M991JXAXCQP090ER7Y1T6TKC (Cierre de contrato y transicion de Boost 12-07, ALTA; ahora junto con la Entrega 12-16), 01M98Y7QV7Z86DH3F6TBJEQJ0Y (Ajuste de propuesta integral Nutresa 12-07, MEDIA), 01M8W2HESVWF4R5SZ50Y8D39JK (LMS Diseno Comercial 12-02, ALTA), 01M8C5Z6D6Y60FD69RWP5HEJZG (Licitacion - Colgas revision, ALTA), 01M87JRM7C1J2PQM6ZXF32M06Y (Revision Colgas 11-25, MEDIA), 01M8Q0W1FJ53GY2GTZPNZQKYTK (OET Optimizacion 11-30, BAJA), 01M8ZG3VHZZZNHZPWRGTGNYG1Y (Daily 12-11, opcional), 01M98N759T4N3DYS92WJJ83JPH (Daily 12-14, no), 01M9QXTQ4MKMXR20W092PMEG9G (Daily 12-15, no), 01M9TG7Y6ZKP23VW7RYA2HYBDH (Daily 12-16, no)"
     ],
     "pendientes_confirmacion": [
-      "NUEVA (12-25): confirmar confidencial: true en el crudo del Daily 12-24 (salud personal 00:41-01:01).",
-      "NUEVA (12-25): ASR 'IREX' (01MA2KXH1KK2Y7ETE3PWVB0W8T ?t=2028): son los certificados I-REC? A que cliente corresponde la adenda de 25 millones?",
-      "NUEVA (12-25): 'actuar desde el conocimiento en sitio' (?t=313) quedo fuera por el tope de tres. Matiz de E9 o propuesta aparte?",
+      "NUEVA (12-29): confirmar confidencial: true en el crudo del Daily 12-28 (conversacion a solas sobre personas del equipo, desde 35:15).",
+      "NUEVA (12-29): tipo de 'Revision - Licitacion Promisol' quedo cliente-operativa por duracion; la regla 'Licitacion' arrastrada del 11-27 la haria estrategica.",
+      "NUEVA (12-29): ASR del 12-28: plataforma de evidencias 'AU'/'Hugo'/'Hubo' (01MAF079YEPDKDMRMYND3Z4ARF ?t=606) y servicio de analisis remoto 'BEC'/'DEC'/'Beck' (01MAZ0EV07GFA4HHTTB12243EN ?t=1763). Nombres correctos?",
+      "NUEVA (12-29): por conciliar en el costeo de Promisol: 42 por 4 entre 22 no da 8.02 ni 8.2 (01MAZ0EV07GFA4HHTTB12243EN ?t=959, ?t=967, ?t=926); tamanos de las tres sedes grandes 300/500/800 (?t=1053) frente a 2.300, 788 y 800 (?t=1170).",
+      "NUEVA (12-29): fuera por el tope de tres: falta de practica de la brigada (roza E16) y carpeta con hoja de contexto por proyecto (roza E5).",
+      "Arrastrado 12-25: confirmar confidencial: true en el crudo del Daily 12-24 (salud personal 00:41-01:01).",
+      "Arrastrado 12-25: ASR 'IREX' (01MA2KXH1KK2Y7ETE3PWVB0W8T ?t=2028): son los certificados I-REC? A que cliente corresponde la adenda de 25 millones?",
+      "Arrastrado 12-25: 'actuar desde el conocimiento en sitio' (?t=313) quedo fuera por el tope de tres. Matiz de E9 o propuesta aparte?",
       "Arrastrado 12-24: INFD no esta en clientes.yaml. Registrarla como cliente (con regla de titulo 'INFD') y como empresa del repositorio? Tres situaciones esperan esa respuesta: A3 (01MAHQSR850XG6VQ1Q6ERWMHQX ?t=4137), D3 (misma grabacion ?t=3682) y B7 (01MAHQQM8RVN46PZWQZVHTKT34 ?t=7652). Dos crudos por mover de Sin-clasificar.",
       "Arrastrado 12-24: tipo de la 1-1 con Camilo (01MAD34DPB15VZ7NPJ119286N3): operativa por heuristica; propuesta cliente-estrategica por contenido.",
       "Arrastrado 12-24: Control de Backlog (01MAJ4K5D1HBK02KH6RVV0HVNR): Hybrytec inferido por palabras clave, sin asistentes.",
@@ -70,7 +77,7 @@
       "opcional (11-26): fragmentos LMS < 5 min -> tipo 'otro' / marcar fragmento"
     ],
     "errores": [
-      "El transcript del Daily 12-24 llego en linea y se transcribio al crudo desde esa respuesta; no hay cotejo automatico contra Fireflies."
+      "El transcript de la Revision Promisol 12-28 llego en linea y se transcribio al crudo desde esa respuesta; no hay cotejo automatico contra Fireflies."
     ]
   },
   "ids_procesados": [
@@ -164,6 +171,8 @@
     "01MAHQSR850XG6VQ1Q6ERWMHQX",
     "01MAJ4K5D1HBK02KH6RVV0HVNR",
     "01MAD34DPB15VZ7NPJ119286N3",
-    "01MA2KXH1KK2Y7ETE3PWVB0W8T"
+    "01MA2KXH1KK2Y7ETE3PWVB0W8T",
+    "01MAF079YEPDKDMRMYND3Z4ARF",
+    "01MAZ0EV07GFA4HHTTB12243EN"
   ]
 }
