@@ -1,15 +1,17 @@
 {
-  "ultima_fecha": "2026-12-28T19:00:00Z",
+  "ultima_fecha": "2026-12-29T18:17:04Z",
   "corrida_anterior": {
-    "fecha_ejecucion": "2026-12-29T10:51:00Z",
+    "fecha_ejecucion": "2026-12-30T10:51:00Z",
     "grabaciones_procesadas": 2,
-    "nota": "Dos grabaciones nuevas del 12-28: Daily _ BOOST y Revision - Licitacion Promisol. Ninguna propuesta caducada.",
+    "nota": "Dos grabaciones nuevas del 12-29: LMS - Seguimiento comercial y Daily _ BOOST (sin Oscar). Ninguna propuesta caducada.",
     "crudos": {
-      "01MAF079YEPDKDMRMYND3Z4ARF": "Reuniones/Hybrytec/crudo/2026-12-28_01MAF079YEPDKDMRMYND3Z4ARF.md (1TROH9NmTItArfZBJ_PFWv08fGc-1uUFN), 399 frases 00:07-56:40, 63.380 bytes, fileSize identico. confidencial: true (conversacion sobre personas del equipo).",
-      "01MAZ0EV07GFA4HHTTB12243EN": "Reuniones/Hybrytec/crudo/2026-12-28_01MAZ0EV07GFA4HHTTB12243EN.md (1IejyRhFLHptZC3mOBRy9vObctdW9GTyY), 302 frases 00:00-35:25, 43.475 bytes, fileSize identico."
+      "01MB1GAABH9NEP8FDSRDE7QW8G": "Reuniones/LMS/crudo/2026-12-29_01MB1GAABH9NEP8FDSRDE7QW8G.md (1LgBynCAiE0GYA4HcMsfDadsdB7PK9cQr), 1313 frases 00:01-2:46:31, 178.948 bytes, fileSize identico. Supera ~100 KB.",
+      "01MAF079YBN17HXXPBZ4V8MHM2": "Reuniones/Hybrytec/crudo/2026-12-29_01MAF079YBN17HXXPBZ4V8MHM2.md (15i0YyMtcyUvezy27phLnoNu57t_AOChE), 371 frases 00:05-47:28, 54.335 bytes, fileSize identico. confidencial: true (salud de un tercero y vida familiar)."
     },
-    "conocimiento": "1 situacion (B7). Evidencias (5): B21, C21, E10, E23, E37. Propuestas nuevas: 1 (horas efectivas). Modelo Hybrytec: 1 creencia, 1 decision; actualizadas la situacion A4 (Promisol) y la capacidad de curvas I-V.",
+    "conocimiento": "5 situaciones LMS (C3, B4, D5, D2, B7). Evidencias (2): D13, E23. Propuestas nuevas: 2 (inventario quieto como tapon; nichos que rompen la recurrencia). Modelo LMS: 2 decisiones, 1 creencia, 1 capacidad nuevas; 2 decisiones actualizadas. Modelo Hybrytec: 1 decision nueva; actualizadas la creencia de evidencia y la capacidad de curvas I-V.",
     "decodificar_sugeridas": [
+      "01MB1GAABH9NEP8FDSRDE7QW8G LMS Seguimiento comercial 12-29: ALTA. Oscar anuncia un cierre de diseno (?t=9879). Decodificar junto con 01MAFGMNQ0V953157PM3TW05JE (12-22), 01M9TWRWG84B3801GMYA31V1PX (12-14) y 01M8W2HESVWF4R5SZ50Y8D39JK (12-02).",
+      "01MAF079YBN17HXXPBZ4V8MHM2 Daily 12-29: no.",
       "01MAF079YEPDKDMRMYND3Z4ARF Daily 12-28: no. 01MAZ0EV07GFA4HHTTB12243EN Revision Promisol 12-28: no.",
       "01MA2KXH1KK2Y7ETE3PWVB0W8T Daily 12-24: no.",
       "01MAD34DPB15VZ7NPJ119286N3 1-1 con Camilo 12-23: ALTA. Alcance de la siguiente intervencion.",
@@ -20,11 +22,18 @@
       "Siguen vigentes sin respuesta registrada: 01M9RJDTVDXFPWDBAQ8GZFJ6DB (Junta asesora LMS 12-15, ALTA; decodificar junto con 01M9TWRWG84B3801GMYA31V1PX y 01M8W2HESVWF4R5SZ50Y8D39JK), 01M9T8CSSA1DCNHK91JSS5W45B (Licitacion Colgas - Revision 12-14, ALTA; presentada, respuesta en enero), 01M9TWRWG84B3801GMYA31V1PX (LMS Seguimiento Comercial 12-14, ALTA), 01M991JXAXCQP090ER7Y1T6TKC (Cierre de contrato y transicion de Boost 12-07, ALTA; ahora junto con la Entrega 12-16), 01M98Y7QV7Z86DH3F6TBJEQJ0Y (Ajuste de propuesta integral Nutresa 12-07, MEDIA), 01M8W2HESVWF4R5SZ50Y8D39JK (LMS Diseno Comercial 12-02, ALTA), 01M8C5Z6D6Y60FD69RWP5HEJZG (Licitacion - Colgas revision, ALTA), 01M87JRM7C1J2PQM6ZXF32M06Y (Revision Colgas 11-25, MEDIA), 01M8Q0W1FJ53GY2GTZPNZQKYTK (OET Optimizacion 11-30, BAJA), 01M8ZG3VHZZZNHZPWRGTGNYG1Y (Daily 12-11, opcional), 01M98N759T4N3DYS92WJJ83JPH (Daily 12-14, no), 01M9QXTQ4MKMXR20W092PMEG9G (Daily 12-15, no), 01M9TG7Y6ZKP23VW7RYA2HYBDH (Daily 12-16, no)"
     ],
     "pendientes_confirmacion": [
-      "NUEVA (12-29): confirmar confidencial: true en el crudo del Daily 12-28 (conversacion a solas sobre personas del equipo, desde 35:15).",
-      "NUEVA (12-29): tipo de 'Revision - Licitacion Promisol' quedo cliente-operativa por duracion; la regla 'Licitacion' arrastrada del 11-27 la haria estrategica.",
-      "NUEVA (12-29): ASR del 12-28: plataforma de evidencias 'AU'/'Hugo'/'Hubo' (01MAF079YEPDKDMRMYND3Z4ARF ?t=606) y servicio de analisis remoto 'BEC'/'DEC'/'Beck' (01MAZ0EV07GFA4HHTTB12243EN ?t=1763). Nombres correctos?",
-      "NUEVA (12-29): por conciliar en el costeo de Promisol: 42 por 4 entre 22 no da 8.02 ni 8.2 (01MAZ0EV07GFA4HHTTB12243EN ?t=959, ?t=967, ?t=926); tamanos de las tres sedes grandes 300/500/800 (?t=1053) frente a 2.300, 788 y 800 (?t=1170).",
-      "NUEVA (12-29): fuera por el tope de tres: falta de practica de la brigada (roza E16) y carpeta con hoja de contexto por proyecto (roza E5).",
+      "NUEVA (12-30): LMS 12-29, hablantes inferidos por contenido: 1 Juan, 2 Jorge, 3 Andres, 4 Oscar, 5 Daniela o Laura (sin resolver), 6 Catalina, 7 gerencia general (probablemente Sandra).",
+      "NUEVA (12-30): Copidrogas: el BPO que menciona Juan (01MB1GAABH9NEP8FDSRDE7QW8G ?t=42) reemplaza a la persona con practicante decidida en diciembre, o es la misma figura?",
+      "NUEVA (12-30): piloto Farmatodo: el 40% se dijo para tres tiendas de Cartagena (?t=1918) y no se fijo de nuevo para Medellin. Si Oscar confirma meta y fecha, entra como LMS-H2.",
+      "NUEVA (12-30): propuesta \"Cada nicho nuevo rompe la recurrencia\": confirmar la frontera con A4 (el nicho es la ventaja).",
+      "NUEVA (12-30): confirmar confidencial: true en el crudo del Daily 12-29 (salud de un tercero y vida familiar).",
+      "NUEVA (12-30): cuarto Daily sin Oscar (12-29). Se agrego una evidencia en voz de Gabriel y su decision de verificar generacion. Sigue abierta la regla propuesta el 12-16.",
+      "NUEVA (12-30): fuera por el tope de tres (LMS 12-29): aprender del usuario intensivo (?t=4087), cambio de lenguaje como cambio cultural (?t=9887) y evidencia para D15 (?t=5492, ?t=5567).",
+      "Arrastrado 12-29: confirmar confidencial: true en el crudo del Daily 12-28 (conversacion a solas sobre personas del equipo, desde 35:15).",
+      "Arrastrado 12-29: tipo de 'Revision - Licitacion Promisol' quedo cliente-operativa por duracion; la regla 'Licitacion' arrastrada del 11-27 la haria estrategica.",
+      "Arrastrado 12-29: ASR del 12-28: plataforma de evidencias 'AU'/'Hugo'/'Hubo' (01MAF079YEPDKDMRMYND3Z4ARF ?t=606) y servicio de analisis remoto 'BEC'/'DEC'/'Beck' (01MAZ0EV07GFA4HHTTB12243EN ?t=1763). Nombres correctos?",
+      "Arrastrado 12-29: por conciliar en el costeo de Promisol: 42 por 4 entre 22 no da 8.02 ni 8.2 (01MAZ0EV07GFA4HHTTB12243EN ?t=959, ?t=967, ?t=926); tamanos de las tres sedes grandes 300/500/800 (?t=1053) frente a 2.300, 788 y 800 (?t=1170).",
+      "Arrastrado 12-29: fuera por el tope de tres: falta de practica de la brigada (roza E16) y carpeta con hoja de contexto por proyecto (roza E5).",
       "Arrastrado 12-25: confirmar confidencial: true en el crudo del Daily 12-24 (salud personal 00:41-01:01).",
       "Arrastrado 12-25: ASR 'IREX' (01MA2KXH1KK2Y7ETE3PWVB0W8T ?t=2028): son los certificados I-REC? A que cliente corresponde la adenda de 25 millones?",
       "Arrastrado 12-25: 'actuar desde el conocimiento en sitio' (?t=313) quedo fuera por el tope de tres. Matiz de E9 o propuesta aparte?",
@@ -38,7 +47,6 @@
       "Arrastrado 12-24: 'La velocidad del dinero pesa mas que el margen' roza P17. Fundir o mantener separadas?",
       "Arrastrado 12-24: decision de estructura en consideracion en Hybrytec (01MAD34DPB15VZ7NPJ119286N3 ?t=967): no tomada, sin nota.",
       "Arrastrado 12-23: LMS 12-22: hablantes inferidos por contenido: Speaker 1 Oscar, 2 Andres, 3 gerencia general (probablemente Sandra), 4 Juan, 5 Daniela, 6 Jorge, 7 Catalina. Confirmar o corregir (la creencia 'la gente recuerda la marca' y la duda de LMS-H1 dependen de esto).",
-      "Arrastrado 12-23: LMS 12-22: son dos tipologias de canal (vende en su punto / traslada descuento) o tres (operador logistico, mayorista, cliente final)? Oscar trabaja con dos (52:44, 1:12:13); en 1:11:40 se leen tres nombres provisionales y el resumen de Fireflies fija tres.",
       "Arrastrado 12-23: LMS 12-22, cifras por conciliar: Novaventa '170 mil millones' (57:09) y '170 millones' (1:09:30); perdida '560 millones, 2.560 millones' (2:26:07) y '1.300 millones... 70% de la perdida' (1:29:56); los 307 puntos hacen 'el 80' (47:00) o 'casi el 90%' (1:55:17).",
       "Arrastrado 12-23: LMS-H1 (Copidrogas con venta y contribucion altas): el criterio de refutacion lo redacto el agente. Confirmar o ajustar.",
       "Arrastrado 12-23: confirmar confidencial: true en el crudo de LMS 12-22 (salud personal 00:00-02:41 y 1:27:11-1:27:23).",
@@ -77,7 +85,8 @@
       "opcional (11-26): fragmentos LMS < 5 min -> tipo 'otro' / marcar fragmento"
     ],
     "errores": [
-      "El transcript de la Revision Promisol 12-28 llego en linea y se transcribio al crudo desde esa respuesta; no hay cotejo automatico contra Fireflies."
+      "El crudo de LMS 12-29 pesa 178.948 bytes, por encima de ~100 KB; subio completo.",
+      "Los dos crudos llevan resumen corto, puntos clave, temas y tareas; las notas extendidas del resumen de Fireflies no se copiaron."
     ]
   },
   "ids_procesados": [
@@ -173,6 +182,8 @@
     "01MAD34DPB15VZ7NPJ119286N3",
     "01MA2KXH1KK2Y7ETE3PWVB0W8T",
     "01MAF079YEPDKDMRMYND3Z4ARF",
-    "01MAZ0EV07GFA4HHTTB12243EN"
+    "01MAZ0EV07GFA4HHTTB12243EN",
+    "01MB1GAABH9NEP8FDSRDE7QW8G",
+    "01MAF079YBN17HXXPBZ4V8MHM2"
   ]
 }

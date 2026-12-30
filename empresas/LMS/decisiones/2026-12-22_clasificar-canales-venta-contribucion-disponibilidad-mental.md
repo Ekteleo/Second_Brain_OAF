@@ -16,3 +16,4 @@ evidencia: "https://app.fireflies.ai/view/01MAFGMNQ0V953157PM3TW05JE?t=1892"
 **Por qué:** la clasificación fija cuánto esfuerzo e inversión recibe cada canal ([18:15](https://app.fireflies.ai/view/01MAFGMNQ0V953157PM3TW05JE?t=1095)) y simplifica la conversación. Se revisa en unos seis meses ([34:08](https://app.fireflies.ai/view/01MAFGMNQ0V953157PM3TW05JE?t=2048)).
 
 **Costo de no actuar:** sin cifra dicha. Los dos canales principales no están hoy en A ni en AB ([2:10:30](https://app.fireflies.ai/view/01MAFGMNQ0V953157PM3TW05JE?t=7830)). Por confirmar: si las tipologías son dos o tres; en [1:11:40](https://app.fireflies.ai/view/01MAFGMNQ0V953157PM3TW05JE?t=4300) se leen tres nombres provisionales y Oscar trabaja con dos fenómenos ([52:44](https://app.fireflies.ai/view/01MAFGMNQ0V953157PM3TW05JE?t=3164)).
+**Actualización 2026-12-29:** la tipología quedó en tres canales, con nombre definitivo: [[2026-12-29_canales-eficiencia-visibilidad-directo]].
