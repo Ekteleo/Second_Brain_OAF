@@ -18,3 +18,4 @@ evidencia: "https://app.fireflies.ai/view/01MAF079YBN17HXXPBZ4V8MHM2?t=1720"
 **Costo de no actuar:** sin cifra dicha. La termografía de Invesa hay que repetirla ([27:59](https://app.fireflies.ai/view/01MAF079YBN17HXXPBZ4V8MHM2?t=1679)).
 
 **Pendiente:** el 24 de diciembre Gabriel ya había pedido llevar esta verificación al manual, según [[curvas-iv-con-personal-propio]]. Ninguna grabación confirma que ya esté escrita.
+**Actualización 2026-12-30:** Gabriel la comunicó al equipo con Oscar presente y Oscar la respaldó ([54:33](https://app.fireflies.ai/view/01MAG4X74ER6WCAB29X2BP9N4D?t=3273)), ([55:36](https://app.fireflies.ai/view/01MAG4X74ER6WCAB29X2BP9N4D?t=3336)). La formuló en futuro ("vamos a colocar ahora dentro de los procedimientos"), así que sigue sin constar que esté escrita.
