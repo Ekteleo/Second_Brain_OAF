@@ -1,17 +1,15 @@
 {
-  "ultima_fecha": "2026-12-30T19:30:00Z",
+  "ultima_fecha": "2026-12-31T14:00:00Z",
   "corrida_anterior": {
-    "fecha_ejecucion": "2026-12-31T10:51:00Z",
-    "grabaciones_procesadas": 4,
-    "nota": "Cuatro grabaciones nuevas del 12-30, todas Hybrytec: Daily _ BOOST, dos Entregas BOOST (informativas) e Hybryproject (silenciosa, solo metadatos). Ninguna propuesta caducada.",
+    "fecha_ejecucion": "2027-01-01T10:51:00Z",
+    "grabaciones_procesadas": 1,
+    "nota": "Una grabacion nueva: Daily _ BOOST del 12-31 (Hybrytec), el ultimo de Oscar en la unidad. Ninguna propuesta caducada.",
     "crudos": {
-      "01MAG4X74ER6WCAB29X2BP9N4D": "Reuniones/Hybrytec/crudo/2026-12-30_01MAG4X74ER6WCAB29X2BP9N4D.md (1oV8Jb9MZB8gasM4heab6PGKhPR0ib-Mk), 490 frases 00:20-1:06:33, 73.958 bytes, fileSize identico. confidencial: true.",
-      "01MB3QZN1YZ6M6XMP0XDSBDZYY": "Reuniones/Hybrytec/crudo/2026-12-30_01MB3QZN1YZ6M6XMP0XDSBDZYY.md (1xXLLcRvcGrWccAL0l7ZxSH0Y9_I9gjT1), 380 frases 00:02-51:10, 54.728 bytes, fileSize identico. confidencial: true. Informativa.",
-      "01MAYY9H1Z8A6DHRWCHJF43AEQ": "Reuniones/Hybrytec/crudo/2026-12-30_01MAYY9H1Z8A6DHRWCHJF43AEQ.md (1XZ6hMqgoqTTN10sx0OTNOcnoQtQWIS75), sin_contenido: true, 1.040 bytes.",
-      "01MAWM017ZSE389SZQK0AXPDW9": "Reuniones/Hybrytec/crudo/2026-12-30_01MAWM017ZSE389SZQK0AXPDW9.md (1oROlRfO2xRBNrrkCG4NbzEJbC-E-892M), 534 frases 00:05-1:00:44, 70.333 bytes, fileSize identico. confidencial: true. Informativa."
+      "01MAMEA5M4S1J173X1J43PWXQW": "Reuniones/Hybrytec/crudo/2026-12-31_01MAMEA5M4S1J173X1J43PWXQW.md (1hYvNZL2iahtMuM-8xieMo9KKAuMbeptQ), 278 frases 00:42-44:35, 49.372 bytes, fileSize identico. confidencial: true."
     },
-    "conocimiento": "1 situacion Hybrytec (B7, Invesa). Evidencias (3): E22, E16, E23. Propuestas nuevas: 0. Modelo Hybrytec: 1 decision y 1 capacidad nuevas; actualizadas la creencia de evidencia, la decision de verificar generacion y la capacidad de curvas I-V.",
+    "conocimiento": "1 situacion Hybrytec (A5). Evidencias (2): B11, B13. Propuestas nuevas: 1 (El obstaculo es el camino). Modelo Hybrytec: 1 creencia y 1 decision nuevas; 5 notas actualizadas.",
     "decodificar_sugeridas": [
+      "01MAMEA5M4S1J173X1J43PWXQW Daily 12-31: no.",
       "01MAG4X74ER6WCAB29X2BP9N4D Daily 12-30: no. Entregas 12-30: no, por regla. Hybryproject 12-30: sin contenido.",
       "01MB1GAABH9NEP8FDSRDE7QW8G LMS Seguimiento comercial 12-29: ALTA. Oscar anuncia un cierre de diseno (?t=9879). Decodificar junto con 01MAFGMNQ0V953157PM3TW05JE (12-22), 01M9TWRWG84B3801GMYA31V1PX (12-14) y 01M8W2HESVWF4R5SZ50Y8D39JK (12-02).",
       "01MAF079YBN17HXXPBZ4V8MHM2 Daily 12-29: no.",
@@ -25,12 +23,16 @@
       "Siguen vigentes sin respuesta registrada: 01M9RJDTVDXFPWDBAQ8GZFJ6DB (Junta asesora LMS 12-15, ALTA; decodificar junto con 01M9TWRWG84B3801GMYA31V1PX y 01M8W2HESVWF4R5SZ50Y8D39JK), 01M9T8CSSA1DCNHK91JSS5W45B (Licitacion Colgas - Revision 12-14, ALTA; presentada, respuesta en enero), 01M9TWRWG84B3801GMYA31V1PX (LMS Seguimiento Comercial 12-14, ALTA), 01M991JXAXCQP090ER7Y1T6TKC (Cierre de contrato y transicion de Boost 12-07, ALTA; ahora junto con la Entrega 12-16), 01M98Y7QV7Z86DH3F6TBJEQJ0Y (Ajuste de propuesta integral Nutresa 12-07, MEDIA), 01M8W2HESVWF4R5SZ50Y8D39JK (LMS Diseno Comercial 12-02, ALTA), 01M8C5Z6D6Y60FD69RWP5HEJZG (Licitacion - Colgas revision, ALTA), 01M87JRM7C1J2PQM6ZXF32M06Y (Revision Colgas 11-25, MEDIA), 01M8Q0W1FJ53GY2GTZPNZQKYTK (OET Optimizacion 11-30, BAJA), 01M8ZG3VHZZZNHZPWRGTGNYG1Y (Daily 12-11, opcional), 01M98N759T4N3DYS92WJJ83JPH (Daily 12-14, no), 01M9QXTQ4MKMXR20W092PMEG9G (Daily 12-15, no), 01M9TG7Y6ZKP23VW7RYA2HYBDH (Daily 12-16, no)"
     ],
     "pendientes_confirmacion": [
-      "NUEVA (12-31): los Daily siguen programados en el Fireflies de Oscar aunque desde el 12-31 ya no esta directamente en Boost (01MAG4X74ER6WCAB29X2BP9N4D ?t=2029). Decidir si se dejan de grabar o si Hybrytec lo autoriza. Recomendacion: parar hasta tener autorizacion.",
-      "NUEVA (12-31): Hybryproject 12-30 quedo silenciosa; si la entrega necesitaba respaldo, falta un acta. Tipo cliente-operativa inferido por duracion.",
-      "NUEVA (12-31): confirmar confidencial: true en el Daily y en las dos Entregas del 12-30.",
-      "NUEVA (12-31): ASR: 'PYME'/'Pima'/'P Bank' = Pitman; 'Celsius'/'CEL' = Celsia; '25 de junio'/'21 de junio' = enero. Confirmar.",
-      "NUEVA (12-31): capacidad 'red de aliados fuera de la Costa' creada (pendiente desde 12-22). Confirmar.",
-      "NUEVA (12-31): fuera por el tope de tres: convertir el error repetido en plantilla o agente (?t=1071) y esfuerzo adicional para que el cliente logre su objetivo (?t=2299, roza D2).",
+      "NUEVA (01-01): situacion A5 de Boost quedo con resultado pendiente. Confirmar si el foco funciono y que frentes no se abrieron (?t=2296).",
+      "NUEVA (01-01): hipotesis sin crear: atender bien a RTA reabre Amadecentro, del mismo grupo (01MAMEA5M4S1J173X1J43PWXQW ?t=462). La planteo Gabriel.",
+      "NUEVA (01-01): ASR del 12-31: 'Cloud' = Claude?; 'Flu'/'FL'/'Truth' = fabricante del trazador y su programa?; 'Octus' y 'TEPCO' sin verificar.",
+      "NUEVA (01-01): confirmar confidencial: true en el crudo del Daily 12-31.",
+      "Arrastrado 12-31: los Daily siguen programados en el Fireflies de Oscar aunque desde el 12-31 ya no esta directamente en Boost (01MAG4X74ER6WCAB29X2BP9N4D ?t=2029). Decidir si se dejan de grabar o si Hybrytec lo autoriza. Recomendacion: parar hasta tener autorizacion.",
+      "Arrastrado 12-31: Hybryproject 12-30 quedo silenciosa; si la entrega necesitaba respaldo, falta un acta. Tipo cliente-operativa inferido por duracion.",
+      "Arrastrado 12-31: confirmar confidencial: true en el Daily y en las dos Entregas del 12-30.",
+      "Arrastrado 12-31: ASR: 'PYME'/'Pima'/'P Bank' = Pitman; 'Celsius'/'CEL' = Celsia; '25 de junio'/'21 de junio' = enero. Confirmar.",
+      "Arrastrado 12-31: capacidad 'red de aliados fuera de la Costa' creada (pendiente desde 12-22). Confirmar.",
+      "Arrastrado 12-31: fuera por el tope de tres: convertir el error repetido en plantilla o agente (?t=1071) y esfuerzo adicional para que el cliente logre su objetivo (?t=2299, roza D2).",
       "Arrastrado 12-30: LMS 12-29, hablantes inferidos por contenido: 1 Juan, 2 Jorge, 3 Andres, 4 Oscar, 5 Daniela o Laura (sin resolver), 6 Catalina, 7 gerencia general (probablemente Sandra).",
       "Arrastrado 12-30: Copidrogas: el BPO que menciona Juan (01MB1GAABH9NEP8FDSRDE7QW8G ?t=42) reemplaza a la persona con practicante decidida en diciembre, o es la misma figura?",
       "Arrastrado 12-30: piloto Farmatodo: el 40% se dijo para tres tiendas de Cartagena (?t=1918) y no se fijo de nuevo para Medellin. Si Oscar confirma meta y fecha, entra como LMS-H2.",
@@ -94,8 +96,8 @@
       "opcional (11-26): fragmentos LMS < 5 min -> tipo 'otro' / marcar fragmento"
     ],
     "errores": [
-      "Hybryproject 12-30 llego sin resumen ni transcripcion (skipped).",
-      "Los crudos llevan resumen corto, puntos clave, temas y tareas; las notas extendidas del resumen de Fireflies no se copiaron."
+      "Sin fallas de herramientas.",
+      "El crudo lleva resumen corto, temas, puntos clave y tareas; las notas extendidas del resumen de Fireflies no se copiaron."
     ]
   },
   "ids_procesados": [
@@ -197,6 +199,7 @@
     "01MAG4X74ER6WCAB29X2BP9N4D",
     "01MB3QZN1YZ6M6XMP0XDSBDZYY",
     "01MAYY9H1Z8A6DHRWCHJF43AEQ",
-    "01MAWM017ZSE389SZQK0AXPDW9"
+    "01MAWM017ZSE389SZQK0AXPDW9",
+    "01MAMEA5M4S1J173X1J43PWXQW"
   ]
 }
